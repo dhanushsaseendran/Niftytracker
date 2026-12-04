@@ -1,48 +1,42 @@
 {
-  "timestamp": "2026-12-04T11:58:37.106380+05:30",
-  "marketOpen": true,
-  "price": 25707.05,
+  "timestamp": "2026-12-04T19:35:20.943570+05:30",
+  "marketOpen": false,
+  "price": 25698.9,
   "open": 25765.95,
   "high": 26076.75,
   "low": 25457.15,
-  "change": -58.9,
-  "changePct": -0.23,
-  "signal": "SELL",
-  "crossover": null,
-  "ema9": 25734.72,
-  "ema15": 25735.36,
-  "ema9Angle": -1.8,
-  "emaStatus": "Negative",
-  "vwap": 0,
-  "vwapStatus": "Positive",
-  "nearestSupport": null,
-  "nearestResistance": null,
-  "supportDist": null,
-  "resistanceDist": null,
-  "keyLevelStatus": "Negative",
-  "levelDist": Infinity,
-  "ssl": 25642.2,
-  "bsl": 25802.35,
-  "sslDist": 64.85,
-  "bslDist": 95.3,
-  "sslWarn": false,
-  "bslWarn": false,
+  "change": -67.05,
+  "changePct": -0.26,
+  "signal": "NEUTRAL",
+  "emaStatus": "Neutral",
+  "vwapStatus": "Neutral",
+  "keyLevelStatus": "Neutral",
+  "trendStatus": "Neutral",
+  "ema9": {
+    "value": 25698.9,
+    "angle": 0
+  },
+  "ema15": {
+    "value": 25698.9,
+    "angle": 0
+  },
+  "vwap": {
+    "value": 25698.9,
+    "status": "Neutral"
+  },
+  "keyLevels": {
+    "status": "Neutral"
+  },
   "bankNifty": {
-    "price": 64035.05,
-    "change": 507.2,
-    "changePct": 0.8,
-    "ema9": 64139.84,
-    "ema15": 64108.42,
-    "status": "Positive"
+    "price": 0,
+    "change": 0,
+    "changePct": 0,
+    "status": "Neutral"
   },
   "sensex": {
-    "price": 83988.49,
-    "change": -16.23,
-    "changePct": -0.02,
-    "ema9": 84043.64,
-    "ema15": 83992.96,
-    "status": "Positive"
-  },
-  "pattern": null,
-  "trendStatus": "Neutral"
+    "price": 0,
+    "change": 0,
+    "changePct": 0,
+    "status": "Neutral"
+  }
 }
