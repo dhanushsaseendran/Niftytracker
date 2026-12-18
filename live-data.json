@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-17T21:12:45.300215+05:30",
+  "timestamp": "2026-12-18T15:31:12.255529+05:30",
   "marketOpen": false,
-  "price": 25662.55,
-  "open": 25590.35,
+  "price": 25808.1,
+  "open": 25989.15,
   "high": 26049.4,
   "low": 25456.2,
-  "change": 72.2,
-  "changePct": 0.28,
+  "change": -181.05,
+  "changePct": -0.7,
   "signal": "NEUTRAL",
   "emaStatus": "Neutral",
   "vwapStatus": "Neutral",
   "keyLevelStatus": "Neutral",
   "trendStatus": "Neutral",
   "ema9": {
-    "value": 25662.55,
+    "value": 25808.1,
     "angle": 0
   },
   "ema15": {
-    "value": 25662.55,
+    "value": 25808.1,
     "angle": 0
   },
   "vwap": {
-    "value": 25662.55,
+    "value": 25808.1,
     "status": "Neutral"
   },
   "keyLevels": {
